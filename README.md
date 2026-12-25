@@ -4,7 +4,9 @@ Packages of plugins for [fdash](https://github.com/fdash-app/fdash), the web fil
 Each version of a plugin is a [release](https://github.com/fdash-app/plugins/releases) with one package,
 `<plugin id>-<version>.fdplug`.
 
-**The packages are not licensed for use or distribution yet.** Until a licence is added, all rights are reserved.
+**Free to use, no redistribution.** Each package has its `LICENSE` inside: you may install and use the unmodified package with fdash
+free of charge, privately and in a company, and copy it for yourself. You may not distribute, sell, rent or modify it; link to this
+repository instead. Parts by others keep their own licences, which are in the package too.
 
 ## Installing a plugin
 
