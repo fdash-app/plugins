@@ -2,5 +2,39 @@
   "formatVersion": 1,
   "name": "fdash plugins",
   "homepage": "https://github.com/fdash-app/plugins",
-  "plugins": []
+  "plugins": [
+    {
+      "id": "shelve-movies",
+      "name": "Shelve Movies",
+      "description": "Sorts films into folders and names them by what is known about them.",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "published": "2026-12-25T20:10:31Z",
+          "api": "^0.6.0",
+          "requires": [
+            "commands",
+            "tasks",
+            "files.read",
+            "job.progress",
+            "forms",
+            "kv.user",
+            "settings.read",
+            "http.fetch",
+            "frame.v2",
+            "frame.tab",
+            "frame.state",
+            "frame.tasks",
+            "frame.kv"
+          ],
+          "notes": "https://github.com/fdash-app/plugins/releases/tag/shelve-movies-v0.1.0",
+          "package": {
+            "url": "https://github.com/fdash-app/plugins/releases/download/shelve-movies-v0.1.0/shelve-movies-0.1.0.fdplug",
+            "size": 173999,
+            "sha256": "75adc0239ed020ee524c2935356d757f9369f4c0b05b453f6ce47126d8526a10"
+          }
+        }
+      ]
+    }
+  ]
 }
