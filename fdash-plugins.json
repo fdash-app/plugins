@@ -9,6 +9,28 @@
       "description": "Sorts films into folders and names them by what is known about them.",
       "versions": [
         {
+          "version": "0.2.0",
+          "published": "2026-12-26T18:41:48Z",
+          "api": "^0.6.1",
+          "requires": [
+            "commands",
+            "tasks",
+            "files.read",
+            "job.progress",
+            "forms",
+            "kv.user",
+            "settings.read",
+            "http.fetch",
+            "screens"
+          ],
+          "notes": "https://github.com/fdash-app/plugins/releases/tag/shelve-movies-v0.2.0",
+          "package": {
+            "url": "https://github.com/fdash-app/plugins/releases/download/shelve-movies-v0.2.0/shelve-movies-0.2.0.fdplug",
+            "size": 139959,
+            "sha256": "409ffa996dbc238b6c6b6301ea38c50a3bd8522bd21cc2a0dbe8fc3a9aa843ff"
+          }
+        },
+        {
           "version": "0.1.0",
           "published": "2026-12-25T20:10:31Z",
           "api": "^0.6.0",
