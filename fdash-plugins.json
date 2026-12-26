@@ -42,6 +42,26 @@
       "description": "Sorts music into folders and names it by its tags.",
       "versions": [
         {
+          "version": "0.2.0",
+          "published": "2026-12-26T18:40:09Z",
+          "api": "^0.6.1",
+          "requires": [
+            "commands",
+            "tasks",
+            "files.read",
+            "job.progress",
+            "forms",
+            "kv.user",
+            "screens"
+          ],
+          "notes": "https://github.com/fdash-app/plugins/releases/tag/shelve-music-v0.2.0",
+          "package": {
+            "url": "https://github.com/fdash-app/plugins/releases/download/shelve-music-v0.2.0/shelve-music-0.2.0.fdplug",
+            "size": 163015,
+            "sha256": "ce590605a9d73248e9e66e1f1f14328b4508fb5e0b4ec4e97bc431a12b42938b"
+          }
+        },
+        {
           "version": "0.1.0",
           "published": "2026-12-25T20:16:20Z",
           "api": "^0.6.0",
